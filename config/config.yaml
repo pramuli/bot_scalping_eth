@@ -1,0 +1,14 @@
+﻿risk:
+  initial_capital: 100.0
+  risk_per_trade: 0.02
+  max_position_size: 0.1
+  min_position_size: 10.0
+  leverage: 10
+  max_leverage: 20
+  max_daily_trades: 5
+  max_daily_loss: 0.05
+
+trading:
+  symbol: 'ETH/USDT'
+  timeframe: '1m'
+  test_mode: true

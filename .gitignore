@@ -1,0 +1,20 @@
+# API keys
+config/api_keys.yaml
+
+# Logs
+logs/*
+
+# Data
+data/real_time/*
+
+# Models
+models/trained_model.pkl
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
